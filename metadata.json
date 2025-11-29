@@ -1,0 +1,7 @@
+{
+  "name": "Gauhatt - Farm to Table",
+  "description": "A direct-to-consumer platform connecting local farmers with the community. Features account management for both users and farmers.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
